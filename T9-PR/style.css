@@ -1,0 +1,169 @@
+/* ===== GLOBAL ===== */
+body {
+    horror-font: 'Horror Font', 'Impact', cursive;
+    background: #ffffff;
+    color: #111;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== HEADER / LOGO ===== */
+.header {
+    background: #000;
+    color: #fff;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ===== LOGO KOTAK HORROR ===== */
+.logo-box {
+    width: 280px;
+    margin: 30px auto;
+    padding: 22px;
+    background: #000;
+    color: #fff;
+    border: 3px solid #fff;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.9);
+}
+
+.logo-text {
+    font-family: 'Nosifer', cursive;
+    font-size: 26px;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 6px #000;
+}
+
+.logo-slogan {
+    margin-top: 14px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-style: italic;
+    color: #ccc;
+    border-top: 1px solid #444;
+    padding-top: 8px;
+}
+
+
+.brand {
+    line-height: 1.2;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    font-size: 13px;
+    color: #ccc;
+    font-style: italic;
+}
+
+/* ===== MOTOR IMAGE ===== */
+.hero {
+    width: 100%;
+    height: 260px;
+    background: url('motor.jpg') center/cover no-repeat;
+    filter: grayscale(100%);
+}
+
+/* ===== CONTENT ===== */
+.container {
+    padding: 30px;
+}
+
+h2 {
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #333;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th {
+    background: #000;
+    color: #fff;
+    padding: 14px;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f5f5f5;
+}
+
+/* ===== AKSI ===== */
+.edit {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.hapus {
+    color: #555;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.edit:hover,
+.hapus:hover {
+    text-decoration: underline;
+}
+
+/* ===== FORM ===== */
+form {
+    max-width: 380px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border: 1px solid #ddd;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+button {
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #333;
+}
